@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,total_amount,payment_method,status
+3001,1001,2023-05-10 09:23:45,259.97,Credit Card,Delivered
+3002,1002,2023-05-12 14:45:22,199.99,PayPal,Shipped
+3003,1003,2023-05-15 11:12:33,129.99,Credit Card,Processing
+3004,1001,2023-05-18 16:30:15,74.98,Apple Pay,Delivered
+3005,1004,2023-05-20 10:05:42,229.98,Google Pay,Shipped

@@ -1,0 +1,6 @@
+transaction_id,order_id,payment_method,payment_status,transaction_timestamp
+8001,3001,Credit Card,Completed,2023-05-10 09:24:10
+8002,3002,PayPal,Completed,2023-05-12 14:46:05
+8003,3003,Credit Card,Pending,2023-05-15 11:13:22
+8004,3004,Apple Pay,Completed,2023-05-18 16:30:45
+8005,3005,Google Pay,Completed,2023-05-20 10:06:18

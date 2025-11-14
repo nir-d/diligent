@@ -1,0 +1,19 @@
+# Python cache/virtualenv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project artifacts (do not commit generated data)
+ecommerce.db
+reports/
+*.sqlite
+
+# Editors/IDE
+.vscode/
+.idea/

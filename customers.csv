@@ -1,0 +1,6 @@
+customer_id,name,email,phone,city,state,country,signup_date
+1001,Sarah Johnson,sarah.johnson@example.com,555-0123,Boston,MA,USA,2023-01-15
+1002,Michael Chen,michael.chen@example.com,555-0456,Seattle,WA,USA,2023-02-20
+1003,Emily Rodriguez,emily.rod@example.com,555-0789,Austin,TX,USA,2023-03-10
+1004,David Kim,david.kim@example.com,555-0124,Denver,CO,USA,2023-04-05
+1005,Jessica Patel,jessica.p@example.com,555-0457,Atlanta,GA,USA,2023-05-12
